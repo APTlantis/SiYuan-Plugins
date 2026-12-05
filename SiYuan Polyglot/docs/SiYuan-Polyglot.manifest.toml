@@ -18,7 +18,7 @@ tags = ["siyuan", "plugin", "toml", "local-first"]
 [project]
 type = "desktop-host-plugin"
 stage = "planning"
-version = "0.0.0"
+version = "0.1.0"
 target_version = "0.1.0"
 proposal_readiness = "draft"
 
@@ -39,8 +39,8 @@ completion_percent = 0
 [paths]
 root = ""
 docs = "."
-source = ""
-artifacts = ""
+source = "../plugin"
+artifacts = "../plugin/dist"
 data = ""
 
 [documentation]
@@ -51,7 +51,7 @@ scope = "Scope-Boundary.md"
 risk_assessment = "Risk-Assessment.md"
 success_criteria = "Success-Criteria.md"
 architecture = ""
-release_notes = ""
+release_notes = "v0.1.0-Build-Record.md"
 
 [runtime]
 platform = "SiYuan desktop on Windows (initial verification target)"
@@ -64,16 +64,16 @@ storage = ["local-filesystem", "SiYuan document identity"]
 depends_on_projects = []
 used_by_projects = []
 related_projects = ["Logos-And-Theming"]
-external_dependencies = ["SiYuan plugin API", "CodeMirror 6 (proposed)", "TOML language mode (proposed)"]
+external_dependencies = ["SiYuan plugin API", "CodeMirror 6", "CodeMirror TOML language mode"]
 
 [state]
 stability = "experimental"
-active_development = false
-known_gaps = ["Phase 0 Electron desktop acceptance and final storage decision pending", "DRS applicability and WGS class provisional", "Workspace root and registration pending", "License and distribution channel unassigned", "Supported host range and cross-device sync coverage pending"]
+active_development = true
+known_gaps = ["Electron desktop acceptance pending for the local v0.1.0 build", "DRS applicability and WGS class provisional", "Workspace root and registration pending", "Project license and public distribution channel unassigned", "Cross-device sync and compatibility beyond the tested SiYuan version unverified"]
 technical_debt = "unknown"
 
 [agent]
 read_first = ["SiYuan-Polyglot.manifest.toml", "Project-README.md", "Project-Proposal.md", "Scope-Boundary.md", "Success-Criteria.md", "Risk-Assessment.md", "Roadmap.md", "AGENTS.md"]
 governing_context = "PPS draft; WGS placement pending; DRS provisional."
 safe_to_modify = false
-notes = "Bounded Phase 0 prototype only. Broad implementation requires PPS ready. TOML first; JSON deferred."
+notes = "Operator authorized the local v0.1.0 build on 2026-12-05. PPS remains draft. TOML first; JSON deferred."

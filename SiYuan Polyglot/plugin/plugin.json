@@ -1,0 +1,12 @@
+{
+  "name": "siyuan-polyglot",
+  "author": "SiYuan Polyglot",
+  "url": "",
+  "version": "0.1.0",
+  "minAppVersion": "3.8.12",
+  "backends": ["windows"],
+  "frontends": ["desktop", "browser-desktop"],
+  "displayName": { "default": "SiYuan Polyglot" },
+  "description": { "default": "Import, edit, and export TOML source documents in SiYuan." },
+  "readme": { "default": "README.md" }
+}

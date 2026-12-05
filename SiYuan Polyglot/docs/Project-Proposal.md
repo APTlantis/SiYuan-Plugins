@@ -54,3 +54,5 @@ See [Risk-Assessment.md](Risk-Assessment.md) and [Roadmap.md](Roadmap.md). The f
 User decisions (2026-12-05): eliminate manual TOML wrapping; prefer format-aware source presentation; TOML first, JSON later. Accepted conversational direction: dedicated editor and native notebook association; extensible format boundary. The initial proposal treated the storage location, tree-click redirection, CodeMirror integration, supported host version, theme mapping and DRS applicability as hypotheses. Working name and version number are proposal defaults. Root placement, license, distribution channel and workspace registration remain unassigned.
 
 Phase 0 implementation and test evidence is recorded in [Phase 0 verification](Phase-0-Verification.md). The readiness decision remains draft.
+
+The operator authorized the local v0.1.0 build on 2026-12-05 after Phase 0 review. [The build record](v0.1.0-Build-Record.md) tracks the artifact and acceptance evidence. The authorization covers building and isolated testing. The delivery classification, placement, and native desktop acceptance remain pending.

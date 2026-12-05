@@ -1,0 +1,50 @@
+.polyglot-source {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  background: var(--b3-theme-background);
+  color: var(--b3-theme-on-background);
+}
+
+.polyglot-source__bar,
+.polyglot-source > [role='status'],
+.polyglot-source__recovery:not(:empty) {
+  margin: 0;
+  padding: .5rem .75rem;
+}
+
+.polyglot-source__bar button,
+.polyglot-source dialog button {
+  margin-inline-end: .5rem;
+}
+
+.polyglot-source__mount {
+  min-height: 0;
+  flex: 1;
+}
+
+.polyglot-source .cm-editor { height: 100%; }
+.polyglot-source .cm-cursor { border-inline-start-color: var(--b3-theme-on-background); }
+.polyglot-source .cm-gutters {
+  background: var(--b3-theme-surface);
+  color: var(--b3-theme-on-surface);
+  border-color: var(--b3-border-color);
+}
+.polyglot-source .cm-panels { background: var(--b3-theme-surface); color: inherit; }
+.polyglot-source .cm-textfield { background: var(--b3-theme-background); color: inherit; }
+
+.polyglot-source dialog {
+  background: var(--b3-theme-background);
+  color: var(--b3-theme-on-background);
+  border: 1px solid var(--b3-border-color);
+  border-radius: 8px;
+}
+
+.polyglot-source__recovery > div { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-block: .25rem; }
+.polyglot-dialog { padding: 1rem; }
+.polyglot-dialog label { display: grid; gap: .5rem; margin-block-end: 1rem; }
+.polyglot-dialog > button { margin-inline-end: .5rem; }
+.polyglot-dialog__results { max-height: min(50vh, 26rem); overflow: auto; padding-inline-start: 1.25rem; }
+.polyglot-dialog__results li { overflow-wrap: anywhere; margin-block: .45rem; }
+.polyglot-dialog__results button { margin-inline-start: .5rem; }

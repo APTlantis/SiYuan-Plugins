@@ -2,7 +2,7 @@
 
 A format-aware document plugin for SiYuan, starting with TOML. Import structured source directly, retain notebook context, and edit it as source rather than manually wrapping it in Markdown.
 
-**Status:** PPS draft with a bounded Phase 0 prototype. **Target:** v0.1.0. See [Phase 0 verification](Phase-0-Verification.md) for observed host behavior and the outstanding gate.
+**Status:** PPS draft with a local v0.1.0 build. See the [v0.1.0 build record](v0.1.0-Build-Record.md) for verification and the [plugin guide](../plugin/README.md) for installation and recovery.
 
 ```mermaid
 flowchart TD
@@ -25,12 +25,14 @@ flowchart TD
 | [Success-Criteria.md](Success-Criteria.md) | Completion contract and evidence |
 | [Roadmap.md](Roadmap.md) | Sequencing and feasibility gate |
 | [Phase-0-Verification.md](Phase-0-Verification.md) | Prototype results and outstanding acceptance checks |
+| [v0.1.0-Build-Record.md](v0.1.0-Build-Record.md) | Local package, release notes, and acceptance evidence |
 | [SiYuan-Polyglot.manifest.toml](SiYuan-Polyglot.manifest.toml) | Entity identity and state |
 | [Project-README.md](Project-README.md) | WGS project orientation |
 | [AGENTS.md](AGENTS.md) | Agent read-first and guardrails |
 
-## First safe action
-Continue Phase 0 in a disposable Windows profile or VM. The [prototype](../phase0/README.md) covers a single fixture. Broad implementation starts after the feasibility review and delivery governance are resolved.
+## Installation and acceptance
+
+The operator authorized the local build after reviewing [Phase 0](Phase-0-Verification.md). Use the [plugin guide](../plugin/README.md) for a disposable workspace installation. Electron acceptance, permanent placement, and delivery governance remain open.
 
 ## References for implementation discovery
 - https://github.com/siyuan-note/plugin-sample
@@ -38,4 +40,4 @@ Continue Phase 0 in a disposable Windows profile or VM. The [prototype](../phase
 - https://codemirror.net/docs/
 - https://github.com/codemirror/legacy-modes
 
-These are candidate technical references, not evidence that this plugin has been tested. License and release channel are unassigned.
+The local build record documents the plugin tests. The project license and public distribution channel remain unassigned.

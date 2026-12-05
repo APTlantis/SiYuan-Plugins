@@ -4,6 +4,8 @@
 Prototype in a disposable SiYuan workspace using supported APIs. Create one native document identity, open a custom tab, load TOML with CodeMirror, edit/save, restart and reopen. Test rename/move, backup/restore coverage, disablement and export. Determine whether raw file plus anchor is safe; otherwise test a native code-block-backed source editor. Establish supported encoding and host version, dirty-close handling and recovery. Record actual API behavior, test evidence, storage decision and open-action fallback. Confirm delivery governance and workspace placement with City Hall. Promote PPS from draft to ready only after the gate is accepted; no broad work before that.
 
 ## Phase 1 — Data spine
+
+On 2026-12-05 the operator authorized proceeding with the local v0.1.0 build while the formal gate remained open. See the [build record](v0.1.0-Build-Record.md) for implementation and acceptance status.
 Establish stable association between notebook identity and authoritative source, safe persistence and recovery, and minimal format dispatch. Exit: single-document identity and source lifecycle tests pass.
 
 ## Phase 2 — Core workflows
