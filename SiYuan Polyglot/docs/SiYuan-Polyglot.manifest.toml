@@ -69,7 +69,7 @@ external_dependencies = ["SiYuan plugin API", "CodeMirror 6", "CodeMirror TOML l
 [state]
 stability = "experimental"
 active_development = true
-known_gaps = ["Electron desktop acceptance pending for the local v0.1.0 build", "DRS applicability and WGS class provisional", "Workspace root and registration pending", "Project license and public distribution channel unassigned", "Cross-device sync and compatibility beyond the tested SiYuan version unverified"]
+known_gaps = ["DRS applicability and WGS class provisional", "Workspace root and registration pending", "Project license and public distribution channel unassigned", "Cross-device sync and compatibility beyond the tested SiYuan version unverified"]
 technical_debt = "unknown"
 
 [agent]

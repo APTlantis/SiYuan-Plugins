@@ -32,7 +32,7 @@ flowchart TD
 
 ## Installation and acceptance
 
-The operator authorized the local build after reviewing [Phase 0](Phase-0-Verification.md). Use the [plugin guide](../plugin/README.md) for a disposable workspace installation. Electron acceptance, permanent placement, and delivery governance remain open.
+The operator authorized the local build after reviewing [Phase 0](Phase-0-Verification.md) and confirmed [native desktop acceptance](v0.1.0-Build-Record.md#native-desktop-acceptance) in the Library workspace. Use the [plugin guide](../plugin/README.md) for installation and recovery. Permanent placement and delivery governance remain open.
 
 ## References for implementation discovery
 - https://github.com/siyuan-note/plugin-sample

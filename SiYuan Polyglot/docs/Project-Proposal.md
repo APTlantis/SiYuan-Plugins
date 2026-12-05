@@ -55,4 +55,4 @@ User decisions (2026-12-05): eliminate manual TOML wrapping; prefer format-aware
 
 Phase 0 implementation and test evidence is recorded in [Phase 0 verification](Phase-0-Verification.md). The readiness decision remains draft.
 
-The operator authorized the local v0.1.0 build on 2026-12-05 after Phase 0 review. [The build record](v0.1.0-Build-Record.md) tracks the artifact and acceptance evidence. The authorization covers building and isolated testing. The delivery classification, placement, and native desktop acceptance remain pending.
+The operator authorized the local v0.1.0 build on 2026-12-05 after Phase 0 review and later confirmed native desktop acceptance in the Library workspace. [The build record](v0.1.0-Build-Record.md) tracks the artifact and acceptance evidence. Delivery classification and placement remain pending.

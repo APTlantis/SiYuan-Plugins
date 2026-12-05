@@ -23,4 +23,4 @@ The native fixture's SHA-256 was `7fa1807bb57c6603a6da2deedf209e779f546ff29a5845
 
 An initial sandboxed kernel launch attempted to write the regular SiYuan profile even though `USERPROFILE` was redirected. The sandbox denied those writes. The runner now requires the kernel's supported `--home-dir` flag and checks that the isolated profile registered only the generated workspace before proceeding. The browser run used a fresh Chrome profile.
 
-Electron acceptance still requires a separate Windows account or VM. Cross-device sync and the supported host range remain unverified. The raw store remains the candidate for Phase 0 approval. Permanent placement, parent registration, and the applicable delivery standard remain pending under WGS and PPS. No v0.1 success criterion has been signed off.
+At Phase 0 closeout, Electron acceptance was pending and the raw store was the candidate for approval. The [v0.1.0 desktop acceptance record](v0.1.0-Build-Record.md#native-desktop-acceptance) documents the later operator check. Cross-device sync, compatibility beyond the tested host, permanent placement, parent registration, and the applicable delivery standard remain open.
