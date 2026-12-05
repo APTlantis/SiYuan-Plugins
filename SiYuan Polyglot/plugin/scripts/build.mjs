@@ -23,7 +23,8 @@ const bundle = await build({
 
 const files = { 'index.js': bundle.outputFiles[0].contents };
 for (const name of ['index.css', 'plugin.json', 'README.md']) {
-  files[name] = await readFile(new URL(name, directory));
+  const content = await readFile(new URL(name, directory), 'utf8');
+  files[name] = Buffer.from(content.replace(/\r\n/g, '\n'));
 }
 
 const bundled = new Set();
@@ -36,7 +37,7 @@ for (const name of [...bundled].sort()) {
   const root = new URL(`node_modules/${name}/`, directory);
   const metadata = JSON.parse(await readFile(new URL('package.json', root), 'utf8'));
   const license = await readFile(new URL('LICENSE', root), 'utf8');
-  notices.push(`${name} ${metadata.version}\n\n${license.trim()}`);
+  notices.push(`${name} ${metadata.version}\n\n${license.replace(/\r\n/g, '\n').trim()}`);
 }
 files['THIRD-PARTY-NOTICES.txt'] = Buffer.from(notices.join('\n\n----------------------------------------\n\n') + '\n');
 

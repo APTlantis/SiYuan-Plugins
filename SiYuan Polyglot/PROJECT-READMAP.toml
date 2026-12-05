@@ -1,0 +1,76 @@
+schema = "cityhall.project-readmap"
+version = "1.0"
+
+[project]
+name = "SiYuan Polyglot"
+generated_by = "SiYuan Polyglot LDS registration"
+
+[[mandatory]]
+path = "SiYuan Polyglot.manifest.toml"
+rank = 1
+reason = "Canonical project identity, workspace placement and governing standards"
+
+[[mandatory]]
+path = "Project-README.md"
+rank = 2
+reason = "Project orientation and operator entry points"
+
+[[mandatory]]
+path = "AGENTS.md"
+rank = 3
+reason = "Project-local operating instructions"
+
+[[mandatory]]
+path = "docs/Project-Proposal.md"
+rank = 4
+reason = "PPS intent, scope and current milestone"
+
+[[priority]]
+path = "Library-Interface-Note.md"
+rank = 5
+reason = "LDS package interface, compatibility and stability"
+
+[[priority]]
+path = "docs/v0.1.0-Build-Record.md"
+rank = 6
+reason = "Exact package identity, build and native acceptance evidence"
+
+[[evidence]]
+path = "plugin/test/"
+reason = "Automated source, import and persistence checks"
+
+[[evidence]]
+path = "plugin/scripts/verify-host.mjs"
+reason = "Isolated SiYuan package, editor and recovery verification"
+
+[[secondary]]
+path = "docs/"
+reason = "Version scope, success criteria, risks and roadmap"
+
+[[secondary]]
+path = "phase0/"
+reason = "Historical feasibility prototype"
+
+[[exclude]]
+path = "plugin/node_modules/"
+reason = "Generated dependency tree"
+
+[[exclude]]
+path = "plugin/dist/"
+reason = "Generated installable package output"
+
+[[exclude]]
+path = "plugin/.runs/"
+reason = "Generated host verification workspaces"
+
+[[exclude]]
+path = "phase0/node_modules/"
+reason = "Generated prototype dependency tree"
+
+[[exclude]]
+path = "phase0/dist/"
+reason = "Generated prototype package output"
+
+[[exclude]]
+path = "phase0/.runs/"
+reason = "Generated prototype workspaces"

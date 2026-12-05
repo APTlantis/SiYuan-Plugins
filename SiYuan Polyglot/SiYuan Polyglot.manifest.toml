@@ -1,0 +1,98 @@
+[manifest]
+schema = "APTlantis Entity Manifest"
+schema_version = "2.4"
+manifest_type = "project"
+canonical_name = "SiYuan Polyglot.manifest.toml"
+last_updated = "2026-12-05"
+maintainer = "Herb"
+
+[entity]
+id = "siyuan-polyglot"
+title = "SiYuan Polyglot"
+kind = "package"
+class = "siyuan-plugin"
+status = "planning"
+description = "Format-aware source documents within SiYuan, beginning with TOML."
+tags = ["siyuan", "plugin", "toml", "local-first"]
+
+[project]
+type = "package"
+portfolio_class = "package"
+stage = "planning"
+version = "0.1.0"
+target_version = "0.1.0"
+proposal_readiness = "draft"
+responsibility_posture = "personal"
+
+[governance]
+primary_standard = "PPS"
+primary_standard_path = 'D:\.city_hall\PPS\README.md'
+release_standard = "LDS"
+release_standard_path = 'D:\.city_hall\LDS\README.md'
+release_standard_status = "adopted"
+release_standard_approved_on = "2026-12-05"
+additional_standards = ["WGS"]
+additional_standard_paths = ['D:\.city_hall\WGS\README.md']
+inherits_from = '..\SiYuan-Plugins.manifest.toml'
+proposal_required = true
+
+[lifecycle]
+state = "planning"
+created = "2026-12-05"
+last_updated = "2026-12-05"
+maintainer = "Herb"
+completion_percent = 0
+
+[paths]
+root = 'D:\LDS\SiYuan-Plugins\SiYuan Polyglot'
+docs = "docs"
+source = "plugin"
+artifacts = "plugin/dist"
+data = ""
+
+[documentation]
+project_readme = "Project-README.md"
+readme = "docs/README.md"
+readmap = "PROJECT-READMAP.toml"
+interface_note = "Library-Interface-Note.md"
+proposal = "docs/Project-Proposal.md"
+roadmap = "docs/Roadmap.md"
+scope = "docs/Scope-Boundary.md"
+risk_assessment = "docs/Risk-Assessment.md"
+success_criteria = "docs/Success-Criteria.md"
+architecture = ""
+release_notes = "docs/v0.1.0-Build-Record.md"
+
+[runtime]
+platform = "SiYuan desktop on Windows (initial verification target)"
+language_primary = "TypeScript"
+languages_used = ["TypeScript", "JavaScript"]
+services = []
+storage = ["local-filesystem", "SiYuan document identity"]
+
+[relationships]
+parent = 'D:\LDS\SiYuan-Plugins'
+depends_on_projects = []
+used_by_projects = []
+related_projects = ["Logos-And-Theming"]
+external_dependencies = ["SiYuan plugin API", "CodeMirror 6", "CodeMirror TOML language mode"]
+
+[state]
+stability = "experimental"
+active_development = true
+known_gaps = ["PPS readiness review pending", "Project license and public package distribution channel unassigned", "Cross-device sync and compatibility beyond the tested SiYuan version unverified"]
+technical_debt = "unknown"
+
+[verification]
+build_verified = true
+tests_verified = true
+artifact_verified = true
+release_verified = false
+evidence = "docs/v0.1.0-Build-Record.md"
+
+[agent]
+read_first = ["AGENTS.md", "SiYuan Polyglot.manifest.toml", "PROJECT-READMAP.toml", "Project-README.md", "docs/Project-Proposal.md"]
+authoritative_docs = ["SiYuan Polyglot.manifest.toml", "PROJECT-READMAP.toml", "Project-README.md", "AGENTS.md"]
+governing_context = "LDS package in the SiYuan Plugins group. WGS governs registration. PPS remains draft."
+safe_to_modify = false
+notes = "The operator authorized the local v0.1.0 build, LDS delivery and placement in the existing group on 2026-12-05. TOML is the v0.1 scope. JSON is deferred."
