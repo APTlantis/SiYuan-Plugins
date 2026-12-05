@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "version": "0.1.2",
+  "diagnosis": {
+    "failedNotebookDirectoryPresent": false,
+    "queryNotebookFailedJobs": 40,
+    "failedJobsWithUploadedAssetCheckpoints": 40,
+    "currentConfiguredNotebook": "20261014083200-1qmsm5l",
+    "failedNotebook": "20261014003914-3cp9nwu",
+    "failedJobsWithSavedDocumentIDs": 0,
+    "workspace": "T:\\Workspace"
+  },
+  "checks": {
+    "packageVerification": "passed",
+    "pythonTests": 18,
+    "typescript": "passed",
+    "frontendTests": 16,
+    "productionBuild": "passed"
+  },
+  "runner": "Installed local binaries used because pnpm Corepack attempted an unavailable registry lookup",
+  "limits": [
+    "No installed package or workspace storage changed",
+    "No notebook restoration or job redirection performed",
+    "No desktop acceptance or live API compatibility claim",
+    "Attempted create without a saved ID does not prove no document was created"
+  ],
+  "parentRegistration": "Unchanged identity and scope; no extended navigation update needed"
+}

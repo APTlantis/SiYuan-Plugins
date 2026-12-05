@@ -1,0 +1,116 @@
+.code-artifact-intake {
+  padding: 4px 2px 2px;
+  color: var(--b3-theme-on-background);
+}
+
+.code-artifact-intake__summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 14px;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.code-artifact-intake__title {
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.code-artifact-intake__meta,
+.code-artifact-intake__hash,
+.code-artifact-intake__hint {
+  color: var(--b3-theme-on-surface-light);
+  font-size: 12px;
+}
+
+.code-artifact-intake__hash {
+  font-family: var(--b3-font-family-code);
+}
+
+.code-artifact-intake__group {
+  margin: 10px 0;
+  padding: 0;
+  border: 0;
+}
+
+.code-artifact-intake__group legend {
+  margin-bottom: 5px;
+  color: var(--b3-theme-on-surface-light);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.code-artifact-intake__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.code-artifact-intake__choice {
+  position: relative;
+}
+
+.code-artifact-intake__choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.code-artifact-intake__choice span {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--b3-border-color);
+  border-radius: var(--b3-border-radius-b);
+  background: var(--b3-theme-surface);
+  cursor: pointer;
+}
+
+.code-artifact-intake__choice input:checked + span {
+  border-color: var(--b3-theme-primary);
+  background: var(--b3-theme-primary-lightest);
+  color: var(--b3-theme-primary);
+}
+
+.code-artifact-intake__choice kbd {
+  color: var(--b3-theme-on-surface-light);
+  font: 10px var(--b3-font-family-code);
+}
+
+.code-artifact-intake__notice {
+  margin: 8px 0;
+  padding: 7px 9px;
+  border-left: 3px solid var(--b3-theme-primary);
+  background: var(--b3-theme-surface);
+  font-size: 12px;
+}
+
+.code-artifact-intake__notice--warning {
+  border-left-color: var(--b3-theme-warning);
+}
+
+.code-artifact-intake__notes {
+  width: 100%;
+  margin-top: 8px;
+  resize: vertical;
+}
+
+.code-artifact-config__mapping {
+  min-height: 190px;
+  font-family: var(--b3-font-family-code);
+  font-size: 12px;
+}
+
+.code-artifact-config .b3-label {
+  margin: 10px 0;
+}
+
+@media (max-width: 520px) {
+  .code-artifact-intake__summary {
+    grid-template-columns: 1fr;
+  }
+}

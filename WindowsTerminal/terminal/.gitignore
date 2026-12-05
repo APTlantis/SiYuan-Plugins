@@ -1,0 +1,7 @@
+node_modules/
+.gocache/
+dist/
+index.js
+index.css
+backend/windows-terminal.exe
+package.zip

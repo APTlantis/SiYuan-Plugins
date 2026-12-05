@@ -1,0 +1,17 @@
+.windows-terminal { display: flex; flex-direction: column; height: 100%; min-height: 180px; background: #101317; color: #d8dee9; }
+.windows-terminal__toolbar { display: flex; flex: 0 0 auto; align-items: stretch; min-height: 34px; overflow: hidden; border-bottom: 1px solid var(--b3-border-color); background: var(--b3-theme-surface); }
+.windows-terminal__tabs { display: flex; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.windows-terminal__new { flex: 0 0 auto; padding: 4px 8px; border-radius: 0; font-size: 12px; white-space: nowrap; }
+.windows-terminal__tab { display: inline-flex; align-items: center; gap: 6px; min-width: 0; padding: 5px 8px 5px 10px; border: 0; border-right: 1px solid var(--b3-border-color); background: transparent; color: var(--b3-theme-on-surface); cursor: pointer; font: inherit; font-size: 12px; white-space: nowrap; }
+.windows-terminal__tab:hover { background: var(--b3-list-hover); }
+.windows-terminal__tab--active { color: var(--b3-theme-primary); box-shadow: inset 0 -2px var(--b3-theme-primary); background: var(--b3-theme-background); }
+.windows-terminal__tab--exited { opacity: .68; }
+.windows-terminal__close { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 3px; font-size: 16px; line-height: 1; }
+.windows-terminal__close:hover { background: var(--b3-list-hover); color: var(--b3-theme-error); }
+.windows-terminal__viewport { position: relative; flex: 1 1 auto; min-height: 0; padding: 8px 6px 4px 8px; overflow: hidden; background: #101317; }
+.windows-terminal__session { position: absolute; inset: 8px 6px 4px 8px; }
+.windows-terminal__session[hidden] { display: none; }
+.windows-terminal__session .xterm { height: 100%; }
+.windows-terminal__status { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: var(--b3-theme-on-surface-light); text-align: center; }
+.windows-terminal__status[hidden] { display: none; }
+.windows-terminal__status--error { color: var(--b3-theme-error); }

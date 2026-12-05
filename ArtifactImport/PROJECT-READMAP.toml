@@ -1,0 +1,5 @@
+[project]
+name = "ArtifactImport"
+read_first = ["AGENTS.md", "ArtifactImport.manifest.toml", "Project-Proposal.md", "README.md"]
+implementation = ["src/index.ts", "src/publisher.ts", "worker/worker.py"]
+verification = ["tests", "worker/tests", "VERIFICATION.md"]

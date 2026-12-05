@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-14T15:10:41.011594+00:00",
+  "version": "0.1.2",
+  "entries": [
+    "CAPABILITIES.md",
+    "PACKAGING.md",
+    "README.md",
+    "SETUP.md",
+    "VERIFICATION.md",
+    "i18n/en_US.json",
+    "index.css",
+    "index.js",
+    "plugin.json",
+    "setup.ps1",
+    "worker/requirements-transcription.txt",
+    "worker/requirements.txt",
+    "worker/worker.py"
+  ],
+  "hashes": {
+    "package.zip": "a4ae2a5125a9e336e955f64f4fc6d7b83050fb3aebadfa0b22ae9802d04df138",
+    "index.js": "c823c71ad274908f87f994e43069365c9824a720c1e84cedcd2c52f978f2f219",
+    "worker/worker.py": "68b0a7caa0af63ed2a5bb723b4073225f050cb6bebfb9bdb27a995c8ba436505"
+  },
+  "privateDataExcluded": true,
+  "workerMatchesSource": true
+}

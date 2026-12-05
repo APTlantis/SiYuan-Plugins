@@ -1,0 +1,34 @@
+.polyglot-phase0 {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  background: var(--b3-theme-background);
+  color: var(--b3-theme-on-background);
+}
+
+.polyglot-phase0__bar,
+.polyglot-phase0 [role='status'] {
+  margin: 0;
+  padding: .5rem .75rem;
+}
+
+.polyglot-phase0__bar button,
+.polyglot-phase0 dialog button {
+  margin-inline-end: .5rem;
+}
+
+.polyglot-phase0__mount {
+  min-height: 0;
+  flex: 1;
+}
+
+.polyglot-phase0 .cm-editor { height: 100%; }
+.polyglot-phase0 .cm-cursor { border-inline-start-color: var(--b3-theme-on-background); }
+.polyglot-phase0 .cm-gutters {
+  background: var(--b3-theme-surface);
+  color: var(--b3-theme-on-surface);
+  border-color: var(--b3-border-color);
+}
+.polyglot-phase0 .cm-panels { background: var(--b3-theme-surface); color: inherit; }
+.polyglot-phase0 .cm-textfield { background: var(--b3-theme-background); color: inherit; }

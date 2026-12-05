@@ -1,0 +1,59 @@
+{
+  "version": "3.8.6",
+  "artifacts": [
+    {
+      "filename": "ASUTranscripts.pdf",
+      "overviewId": "20261012210138-u2g9drn",
+      "sections": 1
+    },
+    {
+      "filename": "aptlantis_studio_brand_guidelines_1.pptx",
+      "overviewId": "20261012210140-ikodc4p",
+      "sections": 2
+    },
+    {
+      "filename": "2015-04-13T00_01_00+00_00 - TempleOS - 5-Minute Random Code Walk-Thru #104 (7JY62i_90-g).mp4",
+      "overviewId": "20261012210142-nhssnml",
+      "sections": 2
+    },
+    {
+      "filename": "Context_vs.mp4",
+      "overviewId": "20261012210144-oc4wyrb",
+      "sections": 1
+    },
+    {
+      "filename": "Fewer Mysteries_ A Primer on the City Hall Philosophy.epub",
+      "overviewId": "20261012210145-ozp61qf",
+      "sections": 1
+    }
+  ],
+  "catalog": {
+    "docId": "20261012210139-awhry25",
+    "avId": "20261012210139-2dec1bb",
+    "blockId": "20261012210139-b4ac7f9",
+    "viewId": "20261012210139-vr2gnsc"
+  },
+  "columns": [
+    "Primary Key",
+    "Select",
+    "Format",
+    "Original Filename",
+    "Source Path",
+    "Size",
+    "SHA-256",
+    "Import Date",
+    "Extraction Status",
+    "Warnings",
+    "Tags",
+    "Notes"
+  ],
+  "boundRows": 5,
+  "retryNoDuplicateDocuments": true,
+  "annotationsPreserved": true,
+  "catalogNotesPreserved": true,
+  "generatedEditsProtected": true,
+  "revisionsPreserveEdits": true,
+  "originalDownloadHashesVerified": true,
+  "restartPersistenceVerified": true,
+  "searchResults": 76
+}

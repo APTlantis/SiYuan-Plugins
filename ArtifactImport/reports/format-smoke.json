@@ -1,0 +1,67 @@
+[
+  {
+    "format": ".doc",
+    "status": "complete",
+    "sections": 2,
+    "assets": 3,
+    "warnings": []
+  },
+  {
+    "format": ".docx",
+    "status": "complete",
+    "sections": 2,
+    "assets": 3,
+    "warnings": []
+  },
+  {
+    "format": ".epub",
+    "status": "complete",
+    "sections": 2,
+    "assets": 2,
+    "warnings": []
+  },
+  {
+    "format": ".fb2",
+    "status": "complete",
+    "sections": 2,
+    "assets": 1,
+    "warnings": []
+  },
+  {
+    "format": ".ods",
+    "status": "complete",
+    "sections": 1,
+    "assets": 2,
+    "warnings": []
+  },
+  {
+    "format": ".odt",
+    "status": "complete",
+    "sections": 2,
+    "assets": 3,
+    "warnings": []
+  },
+  {
+    "format": ".rtf",
+    "status": "complete",
+    "sections": 2,
+    "assets": 3,
+    "warnings": []
+  },
+  {
+    "format": ".xls",
+    "status": "partial",
+    "sections": 1,
+    "assets": 2,
+    "warnings": [
+      "XLS extraction uses stored values; formula expressions are not available through xlrd."
+    ]
+  },
+  {
+    "format": ".xlsx",
+    "status": "complete",
+    "sections": 1,
+    "assets": 2,
+    "warnings": []
+  }
+]

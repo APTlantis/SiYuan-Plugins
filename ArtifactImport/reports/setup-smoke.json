@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-13T12:40:59.773Z",
+  "setupSucceeded": true,
+  "quotedBootstrapPythonAccepted": true,
+  "coreModules": {
+    "defusedxml": true,
+    "pypdfium2": true,
+    "PIL": true,
+    "openpyxl": true,
+    "xlrd": true,
+    "odf": true,
+    "faster_whisper": false
+  },
+  "speechNotInstalled": true,
+  "pluginLocalPython": "D:\\LDS\\SiYuan-Plugins\\ArtifactImport\\.test-artifacts\\setup-smoke\\artifact-import\\.venv\\Scripts\\python.exe"
+}

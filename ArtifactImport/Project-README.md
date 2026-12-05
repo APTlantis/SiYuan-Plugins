@@ -1,0 +1,13 @@
+# ArtifactImport project recovery map
+
+2026-10-14 notebook repair: `src/destination.ts` validates saved job/publication notebook identity and availability before conversion and publication. Read-only inspection found 40 `createDocWithMd: Query notebook failed` jobs in `T:\Workspace` pointing to absent notebook `20261014003914-3cp9nwu`; current settings select another notebook. No installed storage or notebook was changed. v0.1.2 supplies recovery guidance; original destination recovery remains an operator action. See `reports/notebook-repair.json` for check results and proof limits.
+
+Implementation: `src/index.ts` (commands, review, configuration, queue/player), `src/worker.ts` (child lifecycle/JSONL), `src/publisher.ts` (uploads and deterministic document recovery), `src/catalog.ts` (version-sensitive attribute views), `worker/worker.py` (conversions). Existing CodeArtifactIntake and WindowsTerminal sources are unchanged.
+
+Read proposal and entity manifest before expanding scope. Interfaces are experimental. Setup and dependencies are packaged explicitly; test runtimes and originals are excluded. `scripts/real-media-smoke.py` exercises operator-selected source files read-only; `scripts/native-smoke.ts` verifies API publication in an isolated SiYuan workspace. `worker/tests` and `tests` cover bounded extraction, protocol failures and publication protection.
+
+Authoritative evidence: VERIFICATION.md and reports beside it. `dist/package.zip` is the shipping artifact; `dist/SHA256SUMS.txt` records hashes. README/SETUP/CAPABILITIES are operator guides.
+
+2026-10-13 repair: PDF/PowerPoint first. v0.1.1 normalizes quoted executable paths, adds explicit core setup, and refuses text-only presentation success when rendering is unavailable or fails. `scripts/visual-smoke.ts` verifies numbered previews via the real worker protocol; `scripts/setup-smoke.ts` exercises fresh extracted-package setup; `scripts/verify-package.py` proves ZIP bytes match tested build bytes. The user subsequently authorized installation in `D:\.library\SiYuan`; see `INSTALLATION-2026-10-13.md` and the installation/installed-worker receipts. Current SiYuan is running `T:\Workspace`, so desktop UI acceptance in the selected D workspace remains outstanding.
+
+Governance: WGS/PPS/LDS project records are present. Parent navigation is registered in `../SiYuan-Plugins.manifest.toml` and `../README.md`. Drive/portfolio records outside this writable root are represented by `PARENT-REGISTRATION.md`; existing portfolio group registration already covers SiYuan-Plugins. No lifecycle promotion or release-readiness claim is made.

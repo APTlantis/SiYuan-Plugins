@@ -1,0 +1,27 @@
+[manifest]
+schema = "APTlantis Entity Manifest"
+schema_version = "2.4"
+manifest_type = "directory"
+canonical_name = "SiYuan-Plugins.manifest.toml"
+last_updated = "2026-10-12"
+maintainer = "Herb"
+
+[entity]
+id = "siyuan-plugins"
+title = "SiYuan Plugins"
+kind = "directory"
+class = "project-group"
+status = "active"
+description = "Private SiYuan plugin source packages."
+
+[directory]
+path = 'D:\LDS\SiYuan-Plugins'
+role = "Plugin package container"
+
+[governance]
+primary_standard = "LDS"
+additional_standards = ["WGS", "PPS", "CTS"]
+inherits_from = 'D:\LDS\LDS.manifest.toml'
+
+[structure]
+children = ["ArtifactImport", "CodeArtifactIntake", "WindowsTerminal"]

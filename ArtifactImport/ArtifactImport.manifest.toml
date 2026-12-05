@@ -1,0 +1,50 @@
+[manifest]
+schema = "APTlantis Entity Manifest"
+schema_version = "2.4"
+manifest_type = "project"
+canonical_name = "ArtifactImport.manifest.toml"
+last_updated = "2026-10-14"
+maintainer = "Herb"
+
+[entity]
+id = "artifact-import"
+title = "SiYuan Artifact Import"
+kind = "package"
+class = "siyuan-plugin"
+status = "experimental"
+description = "Private Windows artifact ingestion with originals, previews, extraction, and catalog registration."
+
+[project]
+id = "artifact-import"
+title = "SiYuan Artifact Import"
+class = "package"
+status = "experimental"
+mission = "Make visual and structured files readable and searchable in SiYuan without losing originals."
+name = "ArtifactImport"
+type = "package"
+
+[proposal]
+id = "artifact-import-proposal"
+status = "approved"
+created = "2026-10-12"
+readiness = "approved-for-build"
+responsibility_posture = "personal"
+operational_personas = ["operator", "maintainer"]
+
+[governance]
+proposal_standard = "PPS"
+workspace_standard = "WGS"
+delivery_standard = "LDS"
+responsibility_posture = "personal"
+additional_standards = ["CTS", "ARHS"]
+
+[criteria]
+success = ["Preserve original bytes", "Searchable numbered extraction", "Retry without duplicate documents or rows", "Protect user edits"]
+failure = ["Overwrite annotations", "Lose originals", "Claim runtime compatibility without evidence"]
+
+[constraints]
+technical = ["Windows desktop", "Local Python worker", "SiYuan API writes only"]
+scope = ["Private package", "No watched folders", "No cloud conversion"]
+
+[agent]
+read_first = ["AGENTS.md", "Project-Proposal.md", "Project-README.md", "Library-Interface-Note.md"]

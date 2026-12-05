@@ -1,0 +1,21 @@
+{
+  "name": "windows-terminal",
+  "author": "Aptlantis",
+  "version": "0.1.0",
+  "minAppVersion": "3.8.4",
+  "backends": ["windows"],
+  "frontends": ["desktop", "desktop-window"],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Windows Terminal",
+    "zh-CN": "Windows 终端"
+  },
+  "description": {
+    "default": "Native, resize-aware PowerShell and Command Prompt sessions in a SiYuan dock.",
+    "zh-CN": "在思源停靠栏中运行支持尺寸调整的原生 PowerShell 和命令提示符会话。"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "keywords": ["terminal", "ConPTY", "PowerShell", "Windows"]
+}

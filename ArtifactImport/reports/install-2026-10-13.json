@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13T19:39:33.149978+00:00",
+  "workspace": "D:\\.library\\SiYuan",
+  "plugin": "D:\\.library\\SiYuan\\data\\plugins\\artifact-import",
+  "backup": "D:\\LDS\\SiYuan-Plugins\\ArtifactImport\\.test-artifacts\\install\\20261013T193933Z",
+  "packageSHA256": "0c0f92005f44a98a49c8aea3fa7089202fd181a0c973711f9fda284a3a5e374a",
+  "files": [
+    "CAPABILITIES.md",
+    "i18n/en_US.json",
+    "index.css",
+    "index.js",
+    "PACKAGING.md",
+    "plugin.json",
+    "README.md",
+    "SETUP.md",
+    "setup.ps1",
+    "VERIFICATION.md",
+    "worker/requirements-transcription.txt",
+    "worker/requirements.txt",
+    "worker/worker.py"
+  ],
+  "storageHashes": {
+    "settings.json": "f2b9a96f33b03c97a95ddf18eb34bbdb806ba4147486277d5179440f17fe27ba",
+    "queue.json": "1d37a6bf08a14d4c645c73f002c3c50dbc81677780d8c8e7aa3a36ef90beee17"
+  },
+  "version": "0.1.1",
+  "installedBytesVerified": true,
+  "savedStoragePreserved": true
+}

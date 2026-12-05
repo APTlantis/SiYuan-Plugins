@@ -1,0 +1,12 @@
+{
+  "name": "siyuan-polyglot-phase0",
+  "author": "SiYuan Polyglot",
+  "url": "",
+  "version": "0.0.1",
+  "minAppVersion": "3.8.12",
+  "backends": ["windows"],
+  "frontends": ["desktop", "browser-desktop"],
+  "displayName": { "default": "SiYuan Polyglot Phase 0" },
+  "description": { "default": "Disposable workspace TOML storage and editor experiment." },
+  "readme": { "default": "README.md" }
+}
