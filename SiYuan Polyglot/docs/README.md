@@ -26,13 +26,15 @@ flowchart TD
 | [Roadmap.md](Roadmap.md) | Sequencing and feasibility gate |
 | [Phase-0-Verification.md](Phase-0-Verification.md) | Prototype results and outstanding acceptance checks |
 | [v0.1.0-Build-Record.md](v0.1.0-Build-Record.md) | Local package, release notes, and acceptance evidence |
-| [SiYuan-Polyglot.manifest.toml](SiYuan-Polyglot.manifest.toml) | Entity identity and state |
-| [Project-README.md](Project-README.md) | WGS project orientation |
-| [AGENTS.md](AGENTS.md) | Agent read-first and guardrails |
+| [SiYuan Polyglot.manifest.toml](../SiYuan%20Polyglot.manifest.toml) | Entity identity and state |
+| [Project-README.md](../Project-README.md) | WGS project orientation |
+| [PROJECT-READMAP.toml](../PROJECT-READMAP.toml) | Project discovery and supporting evidence |
+| [Library-Interface-Note.md](../Library-Interface-Note.md) | LDS host interface and compatibility |
+| [AGENTS.md](../AGENTS.md) | Agent read-first and guardrails |
 
 ## Installation and acceptance
 
-The operator authorized the local build after reviewing [Phase 0](Phase-0-Verification.md) and confirmed [native desktop acceptance](v0.1.0-Build-Record.md#native-desktop-acceptance) in the Library workspace. Use the [plugin guide](../plugin/README.md) for installation and recovery. Permanent placement and delivery governance remain open.
+The operator authorized the local build after reviewing [Phase 0](Phase-0-Verification.md) and confirmed [native desktop acceptance](v0.1.0-Build-Record.md#native-desktop-acceptance) in the Library workspace. The project is registered in the SiYuan Plugins group under LDS for local delivery. Use the [plugin guide](../plugin/README.md) for installation and recovery.
 
 ## References for implementation discovery
 - https://github.com/siyuan-note/plugin-sample

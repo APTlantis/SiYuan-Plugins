@@ -15,7 +15,7 @@ Qualitative initial assessment, not measured probability. Owner for all open con
 | R9 | Batch import produces duplicates or partial entries. | Medium | Detect collisions, isolate per-file failures, report results, avoid orphaned committed records. |
 | R10 | Extensibility becomes premature framework construction. | Medium | TOML only; small internal handler interface; reject unrelated additions. |
 | R11 | Theme or dependency churn adds maintenance overhead. | Medium | Bundle pinned editor dependencies, use host theme variables or minimal adapter; optional reuse of pipeline themes. |
-| R12 | Governing delivery class is unclear for host plugins. | Medium | City Hall review of DRS fit and host-specific packaging requirements before broad implementation. |
+| R12 | Governing delivery class was unclear for host plugins. | Resolved | The operator approved the host-loadable package classification under LDS on 2026-12-05. The [library interface note](../Library-Interface-Note.md) records the host contract and packaging scope. |
 
 ## Gate decision
 R1–R5 and R12 are the initial decision focus. R1 can be accepted with explicit open action. R2–R5 require safe storage and recovery evidence before broad implementation. All risks remain open until tested or explicitly accepted; no risk reduction is asserted by this document alone.

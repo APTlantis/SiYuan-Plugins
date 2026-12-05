@@ -3,7 +3,7 @@ schema = "APTlantis Entity Manifest"
 schema_version = "2.4"
 manifest_type = "directory"
 canonical_name = "SiYuan-Plugins.manifest.toml"
-last_updated = "2026-10-12"
+last_updated = "2026-12-05"
 maintainer = "Herb"
 
 [entity]
@@ -12,7 +12,7 @@ title = "SiYuan Plugins"
 kind = "directory"
 class = "project-group"
 status = "active"
-description = "Private SiYuan plugin source packages."
+description = "Windows SiYuan plugin source packages for local delivery."
 
 [directory]
 path = 'D:\LDS\SiYuan-Plugins'
@@ -24,4 +24,4 @@ additional_standards = ["WGS", "PPS", "CTS"]
 inherits_from = 'D:\LDS\LDS.manifest.toml'
 
 [structure]
-children = ["ArtifactImport", "CodeArtifactIntake", "WindowsTerminal"]
+children = ["ArtifactImport", "CodeArtifactIntake", "SiYuan Polyglot", "WindowsTerminal"]

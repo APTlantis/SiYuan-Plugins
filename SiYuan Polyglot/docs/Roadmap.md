@@ -17,5 +17,7 @@ Run all acceptance tests including byte-level round trips, failure cases, host r
 ## Phase 4 — Release readiness
 Produce reproducible host-compatible plugin package, install/remove and recovery instructions, release notes and applicable delivery evidence under the confirmed standard. Local usable delivery is sufficient; marketplace submission is deferred.
 
+On 2026-12-05 the operator approved LDS for local package delivery and registration in the existing SiYuan Plugins group. The [build record](v0.1.0-Build-Record.md) captures the delivery evidence and remaining verification.
+
 ## Later evolution (not scheduled)
 JSON is the next likely format. Add it only after TOML proves the handler boundary. Evaluate other formats, native search integration and advanced diagnostics independently; none are v0.1 obligations.

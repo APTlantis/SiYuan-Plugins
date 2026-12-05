@@ -2,14 +2,15 @@
 
 | Field | Value |
 |---|---|
-| Project | SiYuan Polyglot (working name) |
-| Type | Desktop host extension / SiYuan plugin |
-| WGS class | desktop-app (provisional closest fit; plugin subclass) |
+| Project | SiYuan Polyglot |
+| Type | Host-loadable package |
+| WGS class | `siyuan-plugin` |
 | Lifecycle | planning |
-| PPS readiness | draft — bounded prototype authorized; broad implementation gated |
+| PPS posture | personal |
+| PPS readiness | draft, with the local v0.1.0 build authorized |
 | Target | v0.1.0 |
 | Theme | Format-aware documents within an existing knowledge workspace |
-| Governing standards | PPS, WGS; DRS provisionally adapted to plugin delivery |
+| Governing standards | PPS for planning, WGS for workspace registration, LDS for package delivery |
 | Date | 2026-12-05 |
 
 ## Problem statement
@@ -48,11 +49,11 @@ Stop or revise the proposal if supported host integration cannot deliver a durab
 SiYuan is the external host, not a project to replace. Logos-And-Theming is a related project with existing CodeMirror theme outputs; reuse is optional and no dependency is imposed. No dependency on the prior SiYuan fork concept. External dependencies: SiYuan plugin API, CodeMirror 6 and TOML mode, package tooling; a TOML parser only if needed for optional diagnostics.
 
 ## Risks and roadmap
-See [Risk-Assessment.md](Risk-Assessment.md) and [Roadmap.md](Roadmap.md). The first phase is a bounded host-integration experiment, not broad implementation. DRS is the provisional closest delivery standard for desktop-host software; City Hall must confirm applicability or record a plugin-specific governance gap before promoting PPS to ready. No standalone installer is implied.
+Phase 0 scoped the work to a bounded host-integration experiment. The local delivery artifact is a SiYuan plugin ZIP governed by LDS. See the [risk assessment](Risk-Assessment.md), [roadmap](Roadmap.md), and [library interface note](../Library-Interface-Note.md).
 
 ## Decision provenance and unresolved matters
-User decisions (2026-12-05): eliminate manual TOML wrapping; prefer format-aware source presentation; TOML first, JSON later. Accepted conversational direction: dedicated editor and native notebook association; extensible format boundary. The initial proposal treated the storage location, tree-click redirection, CodeMirror integration, supported host version, theme mapping and DRS applicability as hypotheses. Working name and version number are proposal defaults. Root placement, license, distribution channel and workspace registration remain unassigned.
+On 2026-12-05 the operator chose TOML-first import, a dedicated source editor, and native notebook association. JSON remains a future format. The initial proposal treated the storage location, tree-click redirection, CodeMirror integration, supported host version, theme mapping and DRS applicability as hypotheses. The project license and public distribution channel remain unassigned.
 
 Phase 0 implementation and test evidence is recorded in [Phase 0 verification](Phase-0-Verification.md). The readiness decision remains draft.
 
-The operator authorized the local v0.1.0 build on 2026-12-05 after Phase 0 review and later confirmed native desktop acceptance in the Library workspace. [The build record](v0.1.0-Build-Record.md) tracks the artifact and acceptance evidence. Delivery classification and placement remain pending.
+The operator authorized the local v0.1.0 build on 2026-12-05 after Phase 0 review, confirmed native desktop acceptance in the Library workspace, and approved registration in the existing SiYuan Plugins group with LDS as the delivery standard. The artifact and acceptance evidence are in the [build record](v0.1.0-Build-Record.md).
